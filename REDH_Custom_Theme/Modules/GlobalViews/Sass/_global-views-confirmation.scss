@@ -1,0 +1,28 @@
+.global-views-confirmation {
+	padding-top: 0;
+}
+
+.global-views-confirmation-footer {
+	margin-top: $sc-margin-lv3;
+}
+
+.global-views-confirmation-confirm-button {
+	background-color: var(--sc-color-primary) !important;
+    border: none !important;
+	@extend .button-primary;
+	@extend .button-medium;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+.global-views-confirmation-cancel-button {
+	background-color: #7a7a7a !important;
+    border: none;
+    color: white;
+	@extend .button-positioning-stack2next;
+	@extend .button-secondary;
+	@extend .button-medium;
+}
+

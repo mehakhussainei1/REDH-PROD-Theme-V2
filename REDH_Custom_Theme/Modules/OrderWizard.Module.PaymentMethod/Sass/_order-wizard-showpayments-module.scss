@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+.order-wizard-showpayments-module-details{
+	@extend .box-column;
+	font-family: 'Montserrat', sans-serif;
+	border-radius: 24px;
+	background: #FFF;
+	margin: auto;
+
+}
+.order-wizard-showpayments-module-details-body {
+	@extend .row;
+	h3 {
+		margin-bottom: $sc-margin-lv3;
+	}
+}
+.order-wizard-showpayments-module-billing-address{
+	@extend .col-xs-12;
+	@extend .col-sm-6;
+	margin-bottom: $sc-margin-lv3;
+
+  @media (min-width: $screen-sm-min){
+  	margin-bottom: 0
+  }
+}
+
+.order-wizard-showpayments-module-payment-method{
+	@extend .col-xs-12;
+	@extend .col-sm-6;
+
+	.payment-methods-summary {
+		min-height: inherit;
+	}
+}
+.payment-methods-summary {
+	@extend .info-card;
+}
+.order-wizard-showpayments-module-payment-address-edit {
+	margin-top: $sc-margin-lv3;
+	display: inline-block;
+}
+.order-wizard-showpayments-module-billing-address-edit {
+  margin-bottom: $sc-margin-lv3;
+  margin-top: $sc-margin-lv3;
+	display: inline-block;
+	@media (min-width: $screen-sm-min){
+		margin-bottom: 0;
+	}
+}
+
+
+
+.order-wizard-showpayments-module-payment-methods-summary{
+	@extend .payment-methods-summary;
+}
+.order-wizard-showpayments-module-section-header{
+	color:black;
+	font-size: 20px;
+}
+
+.order-wizard-showpayments-module-billing-address-edit{
+    color: var(--sc-color-secondary);
+}
+.order-wizard-showpayments-module-billing-address-edit:hover{
+    color: var(--sc-color-secondary);
+}

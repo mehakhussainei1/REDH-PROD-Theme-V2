@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+.order-wizard-confirmation-module {
+	display: block;
+	padding: 35px;
+	background: #fbfbfb;
+	// border: 1px solid $sc-color-success-border;
+	border-radius: 32px;
+	margin-bottom: $sc-margin-lv6;
+	max-width: 475px;
+	margin: 0 auto;
+	font-family: 'Montserrat', sans-serif;
+	text-align: center;
+}
+.order-wizard-confirmation-module-title {
+	color: black;
+	margin: 0 0 10px;
+	font-family: 'Montserrat', sans-serif;
+}
+.order-wizard-confirmation-module-body {
+	// color: $sc-color-success;
+	color: black;
+	font-family: 'Montserrat', sans-serif;
+}
+.order-wizard-confirmation-module-continue {
+	@extend .button-large;
+	@extend .button-secondary;
+	display:inline-block;
+	margin-top: $sc-margin-lv3;
+	margin-right: $sc-margin-lv4;
+}
+
+.order-wizard-confirmation-module-download-pdf {
+	@extend .button-large;
+	@extend .button-tertiary;
+	display:inline-block;
+	// margin-top: $sc-margin-lv3;
+	background: none;
+	border: none;
+	color: var(--sc-color-secondary);
+	letter-spacing: unset;
+	text-decoration: underline;
+}
+.order-wizard-confirmation-module-download-pdf > span{
+	vertical-align: middle;
+	padding-left: 10px;
+}
+.order-wizard-confirmation-module-download-pdf:hover,
+.order-wizard-confirmation-module-download-pdf:active,
+.order-wizard-confirmation-module-download-pdf:focus{
+	background:inherit;
+	color: var(--sc-color-secondary-hover);
+}
+.enroll-now-custom-thanks {
+	width: auto;
+	padding: 15px 30px;
+	font-size: 16px;
+	font-weight: bold;
+	color: white;
+	background-color: var(--sc-color-btn);
+	border-radius: 100px;
+	cursor: pointer;
+	display: inline-block;
+	border: none;
+	margin-top: 10px;
+  }
+  .enroll-now-custom:hover,.enroll-now-custom:focus,.enroll-now-custom:active{
+	background-color: var(--sc-color-btn-hover);
+ }
+ .pay-success-img-custom{
+	margin-bottom: 15px;
+ }
+//  .success-msg-custom{
+// 	margin-bottom: 20px;
+//  }

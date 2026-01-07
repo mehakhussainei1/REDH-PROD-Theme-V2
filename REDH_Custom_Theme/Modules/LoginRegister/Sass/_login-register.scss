@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+.login-register-header{
+	@extend .row;
+	margin-bottom: $sc-margin-lv4;
+	display: none;
+}
+
+.login-register-title{
+	@extend .col-xs-12;
+}
+
+.login-register-body{
+	@extend .row;
+}
+
+.login-register-body-colored{
+	@extend .login-register-body;
+	background-color: $sc-color-theme-background;
+
+	padding: $sc-padding-lv8 $sc-padding-lv1;
+
+	@media (min-width: $screen-md-min){
+		padding: $sc-padding-lv8 $sc-padding-lv5;
+	}
+}
+
+.login-register-wrapper-column-login,
+.login-register-wrapper-column-register{
+	@extend .col-xs-12;
+	// @extend .col-sm-6;
+	@extend .col-sm-12;
+}
+
+.login-register-wrapper-login,
+.login-register-wrapper-register{
+	@extend .box-column;
+}
+.custom-title-register{
+	// border: 1px solid red;	
+	padding: 10px;
+	color: var(--sc-color-secondary);
+	text-align: center;
+	font-family: 'Montserrat',sans-serif;
+	font-weight: 800;
+}
+.login-register-wrapper-register{
+	// border-radius: 40px;
+	background: none !important;
+	width: 85%;
+	margin: 0 auto;
+}
+.login-register-wrapper-login{
+	border-radius: 40px;
+	width: 75%;
+	margin: 0 auto;
+	margin-bottom: 25px;
+}
+.login-register-title-register{
+	font-family: 'Montserrat',sans-serif;
+	background:#fbfbfb;
+	padding: 0 25px;
+}
+h2.login-register-title-register{
+	padding: 25px 25px 15px;
+	background:#fbfbfb;
+	border-top-left-radius: 40px;
+	border-top-right-radius: 40px;
+}
+#custom-login-form{
+	display: none;
+}
+#custom-login-register-btn:hover{
+	text-decoration: underline;
+}
+#custom-login-register-btn{
+	color: var(--sc-color-primary);
+	cursor: pointer;
+}
+@media (max-width:390px){
+	.login-register-wrapper-register{
+		width: 95%;
+	}
+}

@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+.login-register-register-form-description {
+	margin-top: $sc-margin-lv4;
+	margin-bottom: $sc-margin-lv4;
+}
+
+.login-register-register-form-controls-group {
+	// margin-top: $sc-margin-lv4;
+	margin-top: 0px;
+	// margin-bottom: 10px;
+}
+
+[data-validation-error=block] {
+	margin-bottom: 15px;
+}
+
+.login-register-register-form-required {
+	@extend .input-required;
+}
+
+.login-register-register-form-input {
+	@extend .input-large;
+}
+
+.login-register-register-form-submit {
+	@extend .button-large;
+	@extend .button-primary;
+}
+
+.login-register-register-form-messages {
+	margin-top: $sc-margin-lv4;
+	margin-bottom: $sc-margin-lv4;
+
+	.global-views-message-error {
+		@extend .message-error;
+		margin-bottom: 20px;
+	}
+
+	.global-views-message-button {
+		display: none;
+	}
+}
+
+.standard-field-1 {
+	grid-area: standard-field-1;
+}
+
+.standard-field-2 {
+	grid-area: standard-field-2;
+}
+
+.standard-field-3 {
+	grid-area: standard-field-3;
+}
+
+.standard-field-4 {
+	grid-area: standard-field-4;
+}
+
+.standard-field-5 {
+	grid-area: standard-field-5;
+}
+
+.custom-field-1 {
+	grid-area: custom-field-1;
+}
+
+.custom-field-2 {
+	grid-area: custom-field-2;
+}
+
+.custom-field-3 {
+	grid-area: custom-field-3;
+}
+
+.gender-heading {
+	grid-area: gender-heading;
+}
+
+.custom-field-container,
+.custom-field-container>div {
+	display: contents;
+}
+
+.standard-field-container {
+	padding: 0 25px 25px;
+	border-bottom-left-radius: 40px;
+	border-bottom-right-radius: 40px;
+	background: #fbfbfb;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-areas: "standard-field-1 standard-field-2"
+		"standard-field-3 custom-field-1"
+		"custom-field-2 ."
+		"gender-heading ."
+		"custom-field-3 ."
+		"standard-field-4 standard-field-5";
+}
+
+.login-register-register-form-controls>input {
+	width: 98%;
+	padding: 15px;
+	border-radius: 12px;
+}
+
+.login-register-register-form-controls>input::placeholder {
+	font-family: 'Montserrat', sans-serif;
+
+}
+
+.custom-btn-wrapper {	
+	display: flex;
+}
+
+.enroll-now-custom-register{
+	font-size: 16px;
+	font-weight: bold;
+	color: white;
+	background-color: var(--sc-color-btn);
+	border-radius: 100px;
+	cursor: pointer;
+	border: none;
+	width: 65%; 
+	height: 40px;
+}
+
+.enroll-now-custom-register:hover,.enroll-now-custom-register:focus,.enroll-now-custom-register:active {
+	background-color: var(--sc-color-btn-hover);
+}
+
+.register-form-bottom-section{
+	text-align: left;
+	margin-top: 10px;
+	margin-left: 15px; 
+	width: 30%;
+}
+
+.bottom-section-btn-wrapper{
+	width: 70%;
+}
+
+.cancel-btn-container {
+	width: 35%;
+	display: inline-block;
+	text-align: right;
+}
+
+.cancel-btn-register{
+	width: 50%; 
+	height: 40px; 
+	background-color: #7a7a7a; 
+	color: white; 
+	border-radius: 25px; 
+	font-weight: bold; 
+	font-size: 15px;
+}
+
+.save-btn-container {
+	width: 65%;
+	display: inline-block;
+	text-align: right;
+}
+
+@media (max-width:1199px) {
+	.register-form-bottom-section {
+		width: 35%;
+	}
+
+	.bottom-section-btn-wrapper{
+		width: 65%;
+	}
+}
+
+@media (max-width:992px) {
+	.standard-field-container {
+		display: block;
+	}
+	.login-register-register-form-controls-group{
+		margin-bottom: 20px;
+	}
+}
+
+@media (max-width: 590px){
+	.save-btn-register{
+		width: 75%;
+	}
+	.cancel-btn-register{
+		width: 65%;
+	}
+}
+@media (max-width:768px){
+	.global-views-message div{
+		padding-left: 20px;
+	}
+	.custom-btn-wrapper{
+		flex-direction: column-reverse;
+	}
+	.register-form-bottom-section{
+		width: 100%;
+		margin-top: 20px;
+	}
+	.bottom-section-btn-wrapper{
+		width: 100%;
+	}
+	.cancel-btn-container{
+		text-align: left;
+		width: 45%;
+	}
+	.save-btn-container{
+		width: 55%;
+	}
+}
+
+@media (max-width: 550px){
+	.bottom-section-btn-wrapper{
+		display: flex;
+		flex-direction: column-reverse;
+	}
+	.save-btn-container{
+		display: block;
+		text-align: center;
+		width: 100%;
+	}
+	.cancel-btn-container{
+		display: block;
+		text-align: center;
+		width: 100%;
+	}
+	.enroll-now-custom-register{
+		width: 70%; 
+		margin-bottom: 15px;
+	}
+	.cancel-btn-register{
+		width: 70%; 
+	}
+	.register-form-bottom-section{
+		text-align: center;
+	}
+}
+
+@media (max-width:420px){
+	.save-and-custom{
+		text-align: center;
+	}
+}
+
+input:-webkit-autofill {
+    background-color: white !important;
+    box-shadow: 0 0 0px 1000px white inset !important;
+}
+
+input, textarea, select, button {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+
+input:focus, textarea:focus, select:focus, button:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.custom-error-message {
+	font-size: 13.95px;
+    color: #c01a29;
+    background-color: #fdf0f2;
+    border: 1px solid #f1ced1;
+    border-radius: 40px;
+    padding: 10px;
+    margin: 5px 0px 15px;
+	display: none;
+}
+
+.register-form-bottom-section{
+	display: none;
+}

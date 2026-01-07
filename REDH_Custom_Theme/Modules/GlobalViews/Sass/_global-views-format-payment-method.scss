@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+.global-views-format-payment-method {
+	font-size:$sc-font-size-m;
+}
+.global-views-format-payment-method p{
+	font-family: 'Montserrat', sans-serif;
+}
+.global-views-format-payment-method-header-icon {
+	@extend .creditcard-header-icon;
+}
+
+.global-views-format-payment-method-street-value{
+	@extend .sc-value;
+}
+
+.global-views-format-payment-method-zip-value{
+	@extend .sc-value;
+}
+
+
+.global-views-format-payment-method-number {
+	@extend .creditcard-number;
+}
+
+
+
+
+
+

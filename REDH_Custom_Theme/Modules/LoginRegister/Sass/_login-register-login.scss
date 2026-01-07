@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+.login-register-login-description{
+	margin-top: $sc-margin-lv4;
+	margin-bottom: $sc-margin-lv4;
+}
+
+.login-register-login-form-controls-group{
+	margin-top: $sc-margin-lv4;
+}
+
+
+
+.login-register-login-form-required {
+	@extend .input-required;
+}
+
+.login-register-login-form-input {
+	@extend .input-large;
+}
+
+.login-register-login-submit {
+	@extend .button-large;
+	@extend .button-primary;
+}
+
+.login-register-login-forgot {
+
+	display:inline-block;
+	margin-top: $sc-margin-lv4;
+
+	@media (min-width: $screen-sm-min) {
+		margin-top: 0;
+		margin-left: $sc-margin-lv2;
+	}
+}
+
+.login-register-login-form-messages {
+	margin-top: $sc-margin-lv4;
+
+	.global-views-message-error {
+		@extend .message-error;
+		margin-bottom: 20px;
+	}
+
+	.global-views-message-button {
+		display: none;
+	}
+}
+
+.login-register-login-form-messages-timeout {
+	@extend .global-views-message;
+	@extend .global-views-message-error;
+}
+
+.login-register-login-form-controls-group {
+	@extend .login-register-register-form-controls-group;
+}
+
+
+.login-register-login-form-controls {
+	@extend .login-register-register-form-controls !optional;
+}
+.login-button-custom-wrapper{
+	display: flex;
+	justify-content: space-between;
+}
+
+.no-account-custom{
+	width: 50%;
+	display: flex;
+	flex-direction: column;
+}
+
+.login-register-wrapper-login{
+	font-family: 'Montserrat',sans-serif;
+}
+
+.login-register-login-forgot{
+	display: inline-block;
+}
+.login-register-custom{
+	display: inline-block;
+	font-family: 'Montserrat',sans-serif;
+	font-size: 18px;
+}
+#login-register-text-custom{
+	font-family: 'Montserrat',sans-serif;
+	font-size: 18px;
+}
+
+.forgot-password-wrapper{
+	margin-left: -10px;
+	margin-top: 5px;
+}
+
+.login-btn-container{
+	width: 50%;
+	text-align: right;
+}
+
+@media (max-width:768px){
+	.forgot-password-wrapper{
+		margin: 0;
+	}
+	.login-register-login-forgot{
+		display: block;
+	}
+	.no-account-custom{
+		margin-bottom: 8px;
+	}
+}
+@media (max-width:550px){
+	.login-button-custom-wrapper{
+		flex-direction: column-reverse;
+	}
+
+	.login-btn-container, .no-account-custom{
+		width: 100%;
+		text-align: center;
+	}
+
+	.login-btn-container > button{
+		width: 75%;
+	}
+	#login-register-text-custom{
+		font-size: 15px;
+	}
+	.login-register-custom{
+		font-size: 15px;
+	}
+}
+
+
+

@@ -1,0 +1,63 @@
+.shopping-layout {
+	@extend %sc-layout;
+}
+
+.shopping-layout-header {
+	margin-bottom: $sc-margin-lv4;
+
+  	@media (min-width: $screen-sm-min){
+		margin-bottom: $sc-margin-lv3;
+	}
+}
+
+.shopping-layout-footer {
+	@extend %sc-footer !optional;
+}
+
+.shopping-layout-breadcrumb, .shopping-layout-notifications {
+	@extend .container;
+}
+
+.shopping-layout-no-javascript-msg {
+	@extend .message-warning;
+	width: 100%;
+}
+
+//Header Tabs Styling
+.blue-circle-fill{
+    background: #0069B5;
+    color: white; 
+    border: none; 
+}
+.blue-bottom-border{
+   border-bottom : 4px solid #0069B5 !important;
+}
+.blue-color{
+   color: #0069B5;
+}
+.no-circle-fill{ 
+   background: none; 
+   color: #686876; 
+   border: "2px solid #EEEEEE";
+}
+.no-bottom-border{ 
+   border-bottom: 4px solid #EEEEEE 
+}
+.no-color{
+   color: #686876
+}
+.pink-circle-fill{
+   background: #ee2966;
+   color: white; 
+   border: none; 
+}
+.pink-bottom-border{
+  border-bottom : 4px solid #ee2966 !important;
+}
+.pink-color{
+  color: #ee2966;
+}
+
+
+
+
